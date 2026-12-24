@@ -76,6 +76,23 @@ Desarrollo de un sitio web corporativo responsive para Minera Poderosa, orientad
 
 **Link:** (https://www.poderosa.com.pe/)
 
+### Landing para el libro del Parque Nacional del RÍO ABISEO – Minera Poderosa
+<img src="landing 4.png">
+
+**Descripción:**
+Maquetación y desarrollo de la landing page para la presentación del libro del Parque Nacional del Río Abiseo, proyecto realizado para Minera Poderosa, orientado a difundir el contenido y valor cultural de esta publicación.
+
+ **Mi participación**
+- Maquetación de la estructura visual y las secciones de la landing page.
+- Implementación de elementos visuales para presentar el libro y su contenido.
+- Adaptación del diseño responsive para dispositivos móviles y escritorio.
+
+**Tecnologías:** HTML5, CSS3, Jquery, Boostrapt, ASP.NET MVC, Responsive Design
+
+**Tipo de proyecto:** Landing.
+
+**Link:** (https://www.poderosa.com.pe/libro-rio-abiseo/landing)
+
 ### Sitio web corporativo – Universidad UDEP | Lima
 <img src="udep.png">
 
@@ -93,6 +110,56 @@ Mantenimiento y adaptación de un sitio web responsive para la Universidad de Pi
 
 **Link:** (https://www.udep.edu.pe/admision/lima/)
 
+### Landing UDEP Day – Universidad UDEP | Lima
+<img src="landing 1.png">
+
+**Descripción:**
+Maquetación y desarrollo de la estructura visual de la landing page del evento UDEP Day de la Universidad de Piura campus Lima, incluyendo la organización de secciones, diseño responsive y desarrollo de la lógica de los formularios para el registro de participantes.
+
+ **Mi participación**
+- Maquetación de la estructura visual de la landing page.
+- Desarrollo de la lógica y validaciones de los formularios de registro.
+- Adaptación del diseño para dispositivos móviles y escritorio (responsive).
+
+**Tecnologías:** HTML5, CSS, Jquery, Boostrapt, Wordpress, PHP, MySql, Responsive Design
+
+**Tipo de proyecto:** Landing.
+
+**Link:** (https://www.udep.edu.pe/admision/lima/landing/udep-day/)
+
+### Landing Pre UDEP – Universidad UDEP | Lima
+<img src="landing 2.png">
+
+**Descripción:**
+Maquetación y desarrollo de la estructura visual de la landing page Pre UDEP de la Universidad de Piura, orientada a presentar información del programa y captar interesados mediante formularios de registro.
+
+ **Mi participación**
+- Maquetación de la estructura y secciones de la landing page.
+- Desarrollo de la lógica y validaciones de los formularios.
+- Implementación del diseño responsive para dispositivos móviles y escritorio.
+
+**Tecnologías:** HTML5, CSS, Jquery, Boostrapt, Wordpress, PHP, MySql, Responsive Design
+
+**Tipo de proyecto:** Landing.
+
+**Link:** (https://www.udep.edu.pe/admision/lima/landing/pre-udep/)
+
+### Landing de Concursos de Becas y SemiBecas – Universidad UDEP | Lima
+<img src="landing 3.png">
+
+**Descripción:**
+Maquetación y desarrollo de la estructura visual de la landing page de Concursos de Becas y Semibecas de la Universidad de Piura, orientada a informar sobre las oportunidades de financiamiento académico y captar postulantes.
+
+ **Mi participación**
+- Maquetación de la estructura visual y las secciones de la landing page.
+- Implementación de la redirección al sistema externo de inscripción de postulantes.
+- Implementación del diseño responsive para móviles y escritorio.
+
+**Tecnologías:** HTML5, CSS, Jquery, Boostrapt, Wordpress, PHP, MySql, Responsive Design
+
+**Tipo de proyecto:** Landing.
+
+**Link:** (https://www.udep.edu.pe/admision/lima/landing/concurso-de-becas-y-semibecas/)
 
 ### Sitio web corporativo – Banco BBVA | Memorias Financieras
 <p><b>Link:</b> (https://extranetperu.grupobbva.pe/memoria2016/)</p>
